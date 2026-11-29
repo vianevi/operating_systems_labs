@@ -1,0 +1,10 @@
+Lab 9 - Exercise 1
+              hits   misses
+random        28-35   25-32
+NFU             44      16
+aging           43      17
+
+
+Findings
+1. Random replacement is the worst and not reproducible, it often throws out one of the heavily used pages 0, 1, 2, which is needed again a moment later, extra page faults.
+2. Aging can only distinguish 8 ticks of history because of the 8-bit counter and only whether a page was used in a tick, not how many times; two pages with the same counter are a tie.
